@@ -1,0 +1,1 @@
+print("Buna, echipa M!ndMatr!x")
